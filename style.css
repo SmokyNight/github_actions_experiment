@@ -305,3 +305,74 @@ button:hover {
 .calculator-key-zero {
   grid-column: span 2;
 }
+
+.zodiac-card {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 18px;
+  width: min(420px, 100%);
+  margin-top: 16px;
+  padding: 20px;
+  border-left: 4px solid #3457d5;
+  border-radius: 0 12px 12px 0;
+  background-color: #ffffff;
+  color: #1f2a44;
+  box-sizing: border-box;
+}
+
+.zodiac-intro {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.zodiac-form {
+  display: grid;
+  gap: 10px;
+}
+
+.zodiac-form label {
+  color: #3457d5;
+  font-weight: 700;
+}
+
+.zodiac-form input {
+  padding: 10px 12px;
+  border: 2px solid #3457d5;
+  border-radius: 8px;
+  color: #1f2a44;
+  background-color: #ffffff;
+  font: inherit;
+}
+
+.zodiac-form input:focus {
+  outline: 3px solid #ffcf33;
+  outline-offset: 2px;
+}
+
+.zodiac-result {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 18px;
+  border-radius: 12px;
+  background-color: #edf1ff;
+  text-align: center;
+}
+
+.zodiac-result[hidden] {
+  display: none;
+}
+
+.zodiac-symbol {
+  color: #3457d5;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.zodiac-name {
+  font-size: 1.2rem;
+}
+
+.zodiac-date-range {
+  color: #5b6478;
+}
