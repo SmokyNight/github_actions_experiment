@@ -6,7 +6,7 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
-    <link rel="stylesheet" href="style.css?v=11" />
+    <link rel="stylesheet" href="style.css?v=12" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   </head>
   <body>
@@ -66,6 +66,14 @@
         aria-pressed="false"
       >
         Calculator
+      </button>
+      <button
+        type="button"
+        class="nav-button"
+        data-page="zodiac"
+        aria-pressed="false"
+      >
+        Zodiac Test
       </button>
     </nav>
 
@@ -143,6 +151,26 @@
           <button type="button" class="calculator-key calculator-key-zero" data-action="digit" data-value="0">0</button>
           <button type="button" class="calculator-key" data-action="decimal">.</button>
         </div>
+      </div>
+    </section>
+
+    <section id="zodiac-page" class="page" hidden>
+      <h1>Find your zodiac sign</h1>
+      <div class="zodiac-card">
+        <p class="zodiac-intro">
+          Select your birthdate to discover your Western zodiac sign.
+        </p>
+        <form id="zodiac-form" class="zodiac-form">
+          <label for="zodiac-birthdate">Birthdate</label>
+          <input id="zodiac-birthdate" type="date" required />
+          <button type="submit">Find my sign</button>
+        </form>
+        <output
+          id="zodiac-result"
+          class="zodiac-result"
+          aria-live="polite"
+          hidden
+        ></output>
       </div>
     </section>
 
@@ -538,9 +566,11 @@
     <script src="quiz.js?v=3"></script>
     <script src="quiz-flags.js?v=2"></script>
     <script src="flags-quiz.js?v=3"></script>
+    <script src="zodiac.js?v=1"></script>
     <script>
       initPaintingQuiz();
       initFlagsQuiz();
+      initZodiacTest();
     </script>
   </body>
 </html>
