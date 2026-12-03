@@ -6,7 +6,7 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
-    <link rel="stylesheet" href="style.css?v=12" />
+    <link rel="stylesheet" href="style.css?v=13" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   </head>
   <body>
@@ -74,6 +74,14 @@
         aria-pressed="false"
       >
         Zodiac Test
+      </button>
+      <button
+        type="button"
+        class="nav-button"
+        data-page="timer"
+        aria-pressed="false"
+      >
+        Timer
       </button>
     </nav>
 
@@ -151,6 +159,67 @@
           <button type="button" class="calculator-key calculator-key-zero" data-action="digit" data-value="0">0</button>
           <button type="button" class="calculator-key" data-action="decimal">.</button>
         </div>
+      </div>
+    </section>
+
+    <section id="timer-page" class="page" hidden>
+      <h1>Timer &amp; stopwatch</h1>
+      <div id="timer-card" class="timer-card" data-mode="stopwatch">
+        <div class="timer-mode-switch" role="group" aria-label="Timer mode">
+          <button
+            type="button"
+            class="timer-mode-button active"
+            data-timer-mode="stopwatch"
+            aria-pressed="true"
+          >
+            Stopwatch
+          </button>
+          <button
+            type="button"
+            class="timer-mode-button"
+            data-timer-mode="timer"
+            aria-pressed="false"
+          >
+            Timer
+          </button>
+        </div>
+        <output
+          id="timer-display"
+          class="timer-display"
+          aria-live="polite"
+          aria-label="Elapsed or remaining time"
+        >
+          00:00.00
+        </output>
+        <div id="timer-setup-panel" class="timer-setup-panel" hidden>
+          <label class="timer-setup-field">
+            Minutes
+            <input
+              id="timer-minutes"
+              class="timer-setup-input"
+              type="number"
+              min="0"
+              max="599"
+              value="1"
+            />
+          </label>
+          <label class="timer-setup-field">
+            Seconds
+            <input
+              id="timer-seconds"
+              class="timer-setup-input"
+              type="number"
+              min="0"
+              max="59"
+              value="0"
+            />
+          </label>
+        </div>
+        <div class="timer-controls">
+          <button id="timer-start-pause" type="button">Start</button>
+          <button id="timer-reset" type="button">Reset</button>
+        </div>
+        <p id="timer-status" class="timer-status" aria-live="polite"></p>
       </div>
     </section>
 
@@ -567,10 +636,12 @@
     <script src="quiz-flags.js?v=2"></script>
     <script src="flags-quiz.js?v=3"></script>
     <script src="zodiac.js?v=1"></script>
+    <script src="timer.js?v=1"></script>
     <script>
       initPaintingQuiz();
       initFlagsQuiz();
       initZodiacTest();
+      initTimerStopwatch();
     </script>
   </body>
 </html>
