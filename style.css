@@ -376,3 +376,110 @@ button:hover {
 .zodiac-date-range {
   color: #5b6478;
 }
+
+.timer-card {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 16px;
+  width: min(360px, 100%);
+  margin-top: 16px;
+  padding: 16px;
+  border-left: 4px solid #3457d5;
+  border-radius: 0 12px 12px 0;
+  background-color: #ffffff;
+  color: #1f2a44;
+}
+
+.timer-mode-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.timer-mode-button {
+  border: 2px solid #3457d5;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #3457d5;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+.timer-mode-button.active {
+  color: #ffffff;
+  background-color: #3457d5;
+}
+
+.timer-mode-button:hover {
+  background-color: #e8edff;
+}
+
+.timer-mode-button.active:hover {
+  background-color: #2947b2;
+}
+
+.timer-display {
+  display: block;
+  width: 100%;
+  padding: 20px 16px;
+  border-radius: 8px;
+  background-color: #edf1ff;
+  color: #1f2a44;
+  font-size: 2.25rem;
+  font-weight: 700;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  box-sizing: border-box;
+}
+
+.timer-card[data-mode="stopwatch"] .timer-setup-panel {
+  display: none !important;
+}
+
+.timer-setup-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.timer-setup-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 700;
+  color: #3457d5;
+}
+
+.timer-setup-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid #3457d5;
+  border-radius: 8px;
+  color: #1f2a44;
+  background-color: #ffffff;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.timer-setup-input:focus {
+  outline: 3px solid #ffcf33;
+  outline-offset: 2px;
+}
+
+.timer-setup-input:disabled {
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+.timer-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.timer-status {
+  min-height: 1.5em;
+  margin: 0;
+  font-weight: 700;
+  color: #3457d5;
+}
